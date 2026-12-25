@@ -1,16 +1,31 @@
-## Hi there 👋
+Hi there, I'm Blessing G. 👋
 
-<!--
-**Blessing-G/Blessing-G** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst | Statistical Analyst
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Data Analyst passionate about transforming raw data into meaningful insights that support informed decision-making.
+
+🛠️ Tools
+
+- Microsoft Excel
+- Power BI
+- SQL
+- SPSS
+
+📊 Areas of Interest
+
+- Data Cleaning and Preparation
+- Data Analysis
+- Statistical Analysis
+- Data Visualization
+- Business Intelligence
+- Research Analysis
+
+📂 My Projects
+
+Here, I share projects that demonstrate my analytical skills, problem-solving abilities, and approach to working with data.
+
+🤝 Let's Connect
+
+- LinkedIn: [https://www.linkedin.com/in/george-blessing-boluwatife-79553722b?utm_source=share_via&utm_content=profile&utm_medium=member_android]
